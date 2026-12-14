@@ -550,7 +550,7 @@
 
 ## others 
 
-- [HTurlet15/reachy_alive](https://github.com/HTurlet15/reachy_alive) - Giving life to the Reachy Mini robot from Pollen Robotics using a biologically-inspired software architecture.
+- [HTurlet15/reachy_alive](https://github.com/HTurlet15/reachy_alive) - Giving life to the Reachy Mini robot from Pollen Robotics.
 - [jellyfin/jellyfin-plugin-openlibrary](https://github.com/jellyfin/jellyfin-plugin-openlibrary) - Open Library metadata plugin for Jellyfin
 - [Meru-Meru-12/awesome-devtools-EU](https://github.com/Meru-Meru-12/awesome-devtools-EU) - Curated list of developer-first tools made in Europe.
 - [ninxsoft/LowProfile](https://github.com/ninxsoft/LowProfile) - A Mac utility to help inspect Apple Configuration Profile payloads.
