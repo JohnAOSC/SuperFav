@@ -146,7 +146,7 @@
 
 ## Python 
 
-- [HTurlet15/reachy_alive](https://github.com/HTurlet15/reachy_alive) - Giving life to the Reachy Mini robot from Pollen Robotics using a biologically-inspired software architecture.
+- [HTurlet15/reachy_alive](https://github.com/HTurlet15/reachy_alive) - Giving life to the Reachy Mini robot from Pollen Robotics.
 - [commaai/openpilot](https://github.com/commaai/openpilot) - openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
 - [josh0xA/darkdump](https://github.com/josh0xA/darkdump) - Open Source Intelligence Interface for Deep Web Scraping
 - [Thunderbottom/PythonCSVtoXLSX](https://github.com/Thunderbottom/PythonCSVtoXLSX) - Python script to convert CSV to XLSX. Batch conversion supported through GUI.
