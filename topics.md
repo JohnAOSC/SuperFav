@@ -117,6 +117,7 @@
 - [terminal](#terminal)
 - [termux](#termux)
 - [termux-hacking](#termux-hacking)
+- [tiktok](#tiktok)
 - [tui](#tui)
 - [typescript](#typescript)
 - [video](#video)
@@ -801,6 +802,10 @@
 ## termux-hacking 
 
 - [Lucksi/Mr.Holmes](https://github.com/Lucksi/Mr.Holmes) - A Complete Osint Tool :mag:
+
+## tiktok 
+
+- [hippiiee/Hippie-OSINT-Toolkit](https://github.com/hippiiee/Hippie-OSINT-Toolkit) - A web based OSINT ressource and tool
 
 ## tui 
 
